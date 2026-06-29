@@ -1,0 +1,16 @@
+# secrets
+.env
+*.key
+*.pem
+*.pfx
+
+# logs
+*.log
+
+# database files
+*.bak
+*.mdf
+*.ldf
+
+# temporary
+tmp/
